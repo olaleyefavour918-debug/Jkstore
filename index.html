@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JK Jewelry N Shades | Premium Jewelry, Watches &amp; Sunglasses in Lagos</title>
+<meta name="description" content="JK Jewelry N Shades — Lagos' trusted supplier of premium jewelry, sunglasses and wristwatches since 2020. Shop quality pieces and order instantly on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF;
+    --text:#111111;
+    --text-soft:#555555;
+    --gold:#C8A96B;
+    --gold-hover:#B28A4A;
+    --card:#FAFAFA;
+    --border:#EAEAEA;
+    --shadow-sm: 0 2px 10px rgba(17,17,17,0.05);
+    --shadow-md: 0 10px 30px rgba(17,17,17,0.08);
+    --shadow-lg: 0 20px 50px rgba(17,17,17,0.12);
+    --radius: 14px;
+    --header-h: 74px;
+    --announce-h: 40px;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{text-decoration:none;color:inherit;}
+  ul{list-style:none;margin:0;padding:0;}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;margin:0;font-weight:700;color:var(--text);}
+  p{margin:0;color:var(--text-soft);line-height:1.7;}
+  button{font-family:'Inter',sans-serif;cursor:pointer;}
+
+  .container{max-width:1240px;margin:0 auto;padding:0 20px;}
+  section{position:relative;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12px;letter-spacing:2.5px;text-transform:uppercase;
+    color:var(--gold-hover);font-weight:600;margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);display:inline-block;}
+
+  .section-head{max-width:640px;margin-bottom:44px;}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.2;letter-spacing:.2px;}
+  .section-head p{margin-top:14px;font-size:16px;}
+
+  /* Reveal on scroll */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s cubic-bezier(.2,.7,.3,1), transform .7s cubic-bezier(.2,.7,.3,1);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ---------- ANNOUNCEMENT BAR ---------- */
+  .announce-bar{
+    background:var(--text);color:#fff;
+    height:var(--announce-h);
+    display:flex;align-items:center;overflow:hidden;
+    font-size:12.5px;letter-spacing:.3px;
+  }
+  .announce-track{
+    display:flex;gap:56px;white-space:nowrap;
+    animation:scrollLeft 22s linear infinite;
+    padding-left:100%;
+  }
+  .announce-bar:hover .announce-track{animation-play-state:paused;}
+  @keyframes scrollLeft{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-100%);}
+  }
+  .announce-track span{opacity:.92;font-weight:500;}
+
+  /* ---------- HEADER ---------- */
+  header.site-header{
+    position:sticky;top:0;z-index:1000;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--border);
+    transition:box-shadow .3s ease, height .3s ease;
+  }
+  header.site-header.scrolled{box-shadow:var(--shadow-sm);}
+  .nav-wrap{
+    display:flex;align-items:center;justify-content:space-between;
+    height:var(--header-h);
+  }
+  .logo{
+    display:flex;flex-direction:column;line-height:1;
+  }
+  .logo .name{font-family:'Playfair Display',serif;font-weight:700;font-size:21px;letter-spacing:.3px;}
+  .logo .name em{font-style:normal;color:var(--gold-hover);}
+  .logo .tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--text-soft);margin-top:3px;}
+
+  nav.main-nav{display:none;}
+  nav.main-nav ul{display:flex;gap:38px;}
+  nav.main-nav a{
+    font-size:14.5px;font-weight:500;color:var(--text);position:relative;padding:6px 0;
+    transition:color .25s ease;
+  }
+  nav.main-nav a::after{
+    content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--gold);
+    transition:width .3s ease;
+  }
+  nav.main-nav a:hover{color:var(--gold-hover);}
+  nav.main-nav a:hover::after{width:100%;}
+
+  .header-actions{display:flex;align-items:center;gap:12px;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:13px 26px;border-radius:100px;font-weight:600;font-size:14.5px;
+    border:1px solid transparent;cursor:pointer;white-space:nowrap;
+    transition:transform .25s ease, box-shadow .25s ease, background .25s ease, color .25s ease, border-color .25s ease;
+  }
+  .btn:active{transform:scale(.97);}
+  .btn-gold{background:var(--gold);color:#fff;box-shadow:0 6px 18px rgba(200,169,107,.35);}
+  .btn-gold:hover{background:var(--gold-hover);box-shadow:0 8px 22px rgba(178,138,74,.42);transform:translateY(-2px);}
+  .btn-outline{background:transparent;color:var(--text);border-color:var(--text);}
+  .btn-outline:hover{background:var(--text);color:#fff;transform:translateY(-2px);}
+  .btn-whatsapp{background:#25D366;color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.32);}
+  .btn-whatsapp:hover{background:#1ebc59;transform:translateY(-2px);box-shadow:0 8px 22px rgba(30,188,89,.4);}
+  .btn-light{background:#fff;color:var(--text);border-color:#fff;}
+  .btn-light:hover{background:transparent;color:#fff;}
+  .btn-block{width:100%;}
+  .btn-sm{padding:10px 18px;font-size:13.5px;}
+
+  .header-actions .btn-whatsapp span.full{display:none;}
+  .hamburger{
+    display:flex;flex-direction:column;gap:5px;background:none;border:none;padding:6px;
+  }
+  .hamburger span{width:24px;height:2px;background:var(--text);border-radius:2px;transition:.3s;}
+  .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .hamburger.open span:nth-child(2){opacity:0;}
+  .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  .mobile-menu{
+    position:fixed;inset:0;top:calc(var(--header-h) + var(--announce-h));
+    background:#fff;z-index:998;
+    transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.7,.3,1);
+    padding:30px 20px;
+  }
+  .mobile-menu.open{transform:translateX(0);}
+  .mobile-menu ul{display:flex;flex-direction:column;gap:6px;}
+  .mobile-menu a{display:block;padding:16px 6px;font-size:19px;font-family:'Playfair Display',serif;font-weight:600;border-bottom:1px solid var(--border);}
+  .mobile-menu .mm-actions{margin-top:26px;display:flex;flex-direction:column;gap:12px;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;min-height:640px;
+    display:flex;align-items:center;
+    background:
+      linear-gradient(180deg, rgba(10,10,10,.72) 0%, rgba(10,10,10,.55) 45%, rgba(10,10,10,.82) 100%),
+      url('https://i.postimg.cc/xTYFZbx4/1784145972772.png') center 30%/cover no-repeat;
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(ellipse at 20% 20%, rgba(200,169,107,.18), transparent 55%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;padding:110px 0 80px;}
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);
+    font-weight:600;margin-bottom:22px;
+  }
+  .hero-eyebrow::before{content:"";width:30px;height:1px;background:var(--gold);}
+  .hero h1{
+    font-size:clamp(34px,5.4vw,60px);line-height:1.12;max-width:820px;
+    letter-spacing:.2px;color:#fff;
+  }
+  .hero h1 em{font-style:italic;color:var(--gold);font-weight:600;}
+  .hero p.sub{
+    margin-top:22px;max-width:560px;font-size:17px;color:rgba(255,255,255,.82);line-height:1.75;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px;}
+  .hero-trust{
+    display:flex;flex-wrap:wrap;gap:28px;margin-top:56px;padding-top:28px;
+    border-top:1px solid rgba(255,255,255,.18);
+  }
+  .hero-trust-item{display:flex;align-items:center;gap:10px;}
+  .hero-trust-item .ico{
+    width:34px;height:34px;border-radius:50%;background:rgba(200,169,107,.18);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold);
+    border:1px solid rgba(200,169,107,.4);
+  }
+  .hero-trust-item span{font-size:13.5px;font-weight:600;color:rgba(255,255,255,.92);}
+
+  /* ---------- SOCIAL PROOF STATS ---------- */
+  .stats{background:var(--text);padding:56px 0;}
+  .stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:36px;text-align:center;}
+  .stat-item h3{color:#fff;font-size:clamp(28px,4vw,40px);}
+  .stat-item h3 span{color:var(--gold);}
+  .stat-item p{color:rgba(255,255,255,.62);margin-top:8px;font-size:13.5px;letter-spacing:.4px;text-transform:uppercase;font-weight:600;}
+
+  /* ---------- ABOUT ---------- */
+  .about{padding:96px 0;}
+  .about-grid{display:grid;grid-template-columns:1fr;gap:48px;align-items:center;}
+  .about-media{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);}
+  .about-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5;transition:transform .8s ease;}
+  .about-media:hover img{transform:scale(1.05);}
+  .about-badge{
+    position:absolute;bottom:20px;left:20px;background:#fff;border-radius:12px;
+    padding:16px 20px;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:14px;
+  }
+  .about-badge .num{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:var(--gold-hover);}
+  .about-badge .lbl{font-size:11.5px;color:var(--text-soft);text-transform:uppercase;letter-spacing:.5px;font-weight:600;line-height:1.4;}
+  .about-copy p{font-size:16px;margin-bottom:0;}
+  .about-points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;}
+  .about-point{display:flex;gap:12px;align-items:flex-start;}
+  .about-point .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);margin-top:7px;flex-shrink:0;}
+  .about-point strong{font-size:14.5px;font-weight:600;display:block;}
+
+  /* ---------- WHOLESALE BANNER ---------- */
+  .wholesale{
+    background:linear-gradient(120deg,#1b1611 0%, #2b2115 55%, #3a2c17 100%);
+    padding:64px 0;position:relative;overflow:hidden;
+  }
+  .wholesale::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 85% 30%, rgba(200,169,107,.35), transparent 55%);
+  }
+  .wholesale-inner{position:relative;z-index:1;display:flex;flex-direction:column;gap:26px;align-items:flex-start;}
+  .wholesale-eyebrow{color:var(--gold);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700;}
+  .wholesale h2{color:#fff;font-size:clamp(24px,3.6vw,34px);max-width:680px;line-height:1.3;margin-top:14px;}
+  .wholesale h2 strong{color:var(--gold);}
+  .wholesale-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px;}
+
+  /* ---------- FEATURED COLLECTIONS ---------- */
+  .collections{padding:96px 0;background:var(--card);}
+  .collections-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:18px;
+  }
+  .collection-card{
+    position:relative;border-radius:var(--radius);overflow:hidden;
+    aspect-ratio:3/4;cursor:pointer;box-shadow:var(--shadow-sm);
+  }
+  .collection-card img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1);}
+  .collection-card::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(0deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,.1) 55%, rgba(0,0,0,.05) 100%);
+  }
+  .collection-card:hover img{transform:scale(1.09);}
+  .collection-label{
+    position:absolute;left:18px;bottom:18px;z-index:2;color:#fff;
+  }
+  .collection-label h3{color:#fff;font-size:20px;}
+  .collection-label span{
+    font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);
+    font-weight:600;display:inline-flex;align-items:center;gap:6px;margin-top:6px;
+  }
+  .collection-card:hover .collection-label span{gap:10px;}
+  .collection-label span svg{transition:transform .3s ease;}
+  .collection-card:hover .collection-label span svg{transform:translateX(4px);}
+
+  /* ---------- PRODUCT GRID ---------- */
+  .products{padding:96px 0;}
+  .filter-bar{
+    display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;margin-bottom:40px;
+    scrollbar-width:none;
+  }
+  .filter-bar::-webkit-scrollbar{display:none;}
+  .filter-btn{
+    flex-shrink:0;padding:11px 22px;border-radius:100px;border:1px solid var(--border);
+    background:#fff;font-size:13.5px;font-weight:600;color:var(--text-soft);
+    transition:all .25s ease;
+  }
+  .filter-btn:hover{border-color:var(--gold);color:var(--gold-hover);}
+  .filter-btn.active{background:var(--text);color:#fff;border-color:var(--text);}
+
+  .product-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  }
+  .product-card{
+    background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:box-shadow .35s ease, transform .35s ease;
+  }
+  .product-card:hover{box-shadow:var(--shadow-md);transform:translateY(-4px);}
+  .product-media{
+    position:relative;aspect-ratio:1/1;overflow:hidden;background:#f1efec;cursor:pointer;
+  }
+  .product-media img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform .6s cubic-bezier(.2,.7,.3,1), opacity .35s ease;
+  }
+  .product-card:hover .product-media img{transform:scale(1.12);}
+  .badge{
+    position:absolute;top:10px;left:10px;z-index:2;
+    font-size:10.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;
+    padding:6px 11px;border-radius:100px;color:#fff;
+  }
+  .badge.new{background:#2E7D32;}
+  .badge.best{background:var(--gold-hover);}
+  .badge.hot{background:#C0392B;}
+  .stock-flag{
+    position:absolute;bottom:10px;left:10px;right:10px;z-index:2;
+    background:rgba(17,17,17,.78);color:#fff;font-size:11px;font-weight:600;
+    padding:6px 10px;border-radius:8px;text-align:center;letter-spacing:.2px;
+    backdrop-filter:blur(2px);
+  }
+  .swatches{display:flex;gap:8px;padding:10px 12px 0;}
+  .swatch{
+    width:40px;height:40px;border-radius:8px;overflow:hidden;border:2px solid transparent;
+    cursor:pointer;flex-shrink:0;opacity:.65;transition:all .25s ease;
+  }
+  .swatch img{width:100%;height:100%;object-fit:cover;}
+  .swatch:hover{opacity:1;}
+  .swatch.active{border-color:var(--gold);opacity:1;box-shadow:0 0 0 1px var(--gold);}
+
+  .product-info{padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px;flex:1;}
+  .product-cat{font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold-hover);font-weight:700;}
+  .product-name{font-size:15px;font-weight:600;font-family:'Inter',sans-serif;color:var(--text);line-height:1.4;min-height:42px;}
+  .product-price{font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:var(--text);}
+  .product-price small{font-size:12px;color:var(--text-soft);font-weight:400;font-family:'Inter',sans-serif;}
+  .product-order{
+    margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    background:#25D366;color:#fff;padding:12px 14px;border-radius:10px;font-weight:600;font-size:13.5px;
+    transition:background .25s ease, transform .25s ease;
+  }
+  .product-order:hover{background:#1ebc59;transform:translateY(-2px);}
+
+  .load-more-wrap{display:flex;justify-content:center;margin-top:44px;}
+
+  /* ---------- CUSTOM REQUEST ---------- */
+  .custom-request{padding:0 0 96px;}
+  .cr-card{
+    border-radius:24px;padding:56px 32px;text-align:center;color:#fff;
+    background:linear-gradient(135deg,#171310 0%, #2c2116 45%, #4a3419 100%);
+    position:relative;overflow:hidden;
+  }
+  .cr-card::before{
+    content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+    background:radial-gradient(circle, rgba(200,169,107,.35), transparent 65%);
+    top:-140px;right:-100px;
+  }
+  .cr-card::after{
+    content:"";position:absolute;width:280px;height:280px;border-radius:50%;
+    background:radial-gradient(circle, rgba(200,169,107,.22), transparent 65%);
+    bottom:-120px;left:-90px;
+  }
+  .cr-inner{position:relative;z-index:1;max-width:660px;margin:0 auto;}
+  .cr-card h2{color:#fff;font-size:clamp(24px,3.6vw,32px);margin-bottom:18px;}
+  .cr-card p{color:rgba(255,255,255,.78);font-size:15.5px;margin-bottom:30px;}
+  .cr-updated{
+    display:inline-block;margin-top:22px;font-size:12px;letter-spacing:.5px;color:var(--gold);
+    text-transform:uppercase;font-weight:600;
+  }
+
+  /* ---------- ASSURANCE ---------- */
+  .assurance{padding:0 0 96px;}
+  .assurance-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+  .assurance-item{
+    text-align:center;padding:34px 18px;border:1px solid var(--border);border-radius:var(--radius);
+    background:var(--card);transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .assurance-item:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);}
+  .assurance-item .ico{
+    width:54px;height:54px;border-radius:50%;background:#fff;border:1px solid var(--border);
+    display:flex;align-items:center;justify-content:center;margin:0 auto 16px;color:var(--gold-hover);
+  }
+  .assurance-item h4{font-size:15.5px;margin-bottom:8px;}
+  .assurance-item p{font-size:13.5px;}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:#111111;color:rgba(255,255,255,.72);padding:70px 0 26px;}
+  .footer-grid{display:grid;grid-template-columns:1fr;gap:42px;}
+  .footer-brand .logo .name{color:#fff;}
+  .footer-brand .logo .tag{color:rgba(255,255,255,.5);}
+  .footer-brand p{margin-top:16px;font-size:14px;color:rgba(255,255,255,.55);max-width:340px;}
+  .footer-col h4{color:#fff;font-size:14.5px;margin-bottom:20px;letter-spacing:.3px;}
+  .footer-col ul{display:flex;flex-direction:column;gap:12px;}
+  .footer-col a{font-size:14px;color:rgba(255,255,255,.62);transition:color .2s ease;}
+  .footer-col a:hover{color:var(--gold);}
+  .footer-hours{font-size:14px;color:rgba(255,255,255,.62);}
+  .secure-box{
+    background:rgba(200,169,107,.08);border:1px solid rgba(200,169,107,.28);
+    border-radius:12px;padding:18px 20px;margin-top:8px;
+  }
+  .secure-box p{font-size:13px;color:rgba(255,255,255,.68);margin-bottom:8px;}
+  .secure-box .acct{color:var(--gold);font-weight:700;font-size:14.5px;font-family:'Playfair Display',serif;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.1);margin-top:50px;padding-top:26px;
+    display:flex;flex-direction:column;gap:12px;align-items:flex-start;font-size:13px;color:rgba(255,255,255,.45);
+  }
+
+  /* ---------- STICKY MOBILE WHATSAPP BAR ---------- */
+  .mobile-sticky-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:997;
+    background:#fff;border-top:1px solid var(--border);
+    padding:12px 16px;box-shadow:0 -8px 24px rgba(0,0,0,.08);
+    display:flex;gap:10px;
+  }
+  .mobile-sticky-cta .btn{flex:1;}
+
+  .floating-whatsapp{
+    position:fixed;right:18px;bottom:86px;z-index:996;
+    width:58px;height:58px;border-radius:50%;background:#25D366;
+    display:flex;align-items:center;justify-content:center;color:#fff;
+    box-shadow:0 10px 26px rgba(37,211,102,.45);
+    animation:pulseWA 2.6s ease-in-out infinite;
+  }
+  @keyframes pulseWA{
+    0%,100%{box-shadow:0 10px 26px rgba(37,211,102,.45);}
+    50%{box-shadow:0 10px 26px rgba(37,211,102,.75), 0 0 0 10px rgba(37,211,102,.12);}
+  }
+
+  /* Lightbox for main image tap-zoom on mobile (simple) */
+  .toast{
+    position:fixed;left:50%;bottom:110px;transform:translateX(-50%) translateY(20px);
+    background:#111;color:#fff;padding:12px 20px;border-radius:100px;font-size:13.5px;font-weight:600;
+    box-shadow:var(--shadow-md);opacity:0;pointer-events:none;transition:.3s ease;z-index:1200;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(min-width:640px){
+    .stats-grid{grid-template-columns:repeat(4,1fr);}
+    .collections-grid{grid-template-columns:repeat(3,1fr);}
+    .product-grid{grid-template-columns:repeat(3,1fr);}
+    .assurance-grid{grid-template-columns:repeat(4,1fr);}
+  }
+  @media(min-width:860px){
+    .about-grid{grid-template-columns:1fr 1fr;}
+    .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1.2fr;}
+    .wholesale-inner{flex-direction:row;align-items:center;justify-content:space-between;}
+    .wholesale h2{margin-top:0;}
+  }
+  @media(min-width:900px){
+    nav.main-nav{display:block;}
+    .hamburger{display:none;}
+    .header-actions .btn-whatsapp span.full{display:inline;}
+    .mobile-menu{display:none;}
+  }
+  @media(min-width:1000px){
+    .collections-grid{grid-template-columns:repeat(5,1fr);}
+    .product-grid{grid-template-columns:repeat(4,1fr);}
+  }
+  @media(prefers-reduced-motion: reduce){
+    *{animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announce-bar">
+  <div class="announce-track">
+    <span>🚚 Nationwide Delivery</span>
+    <span>🔒 Secure Payments</span>
+    <span>⭐ 1,000+ Verified Reviews</span>
+    <span>🚚 Nationwide Delivery</span>
+    <span>🔒 Secure Payments</span>
+    <span>⭐ 1,000+ Verified Reviews</span>
+  </div>
+</div>
+
+<!-- STICKY HEADER -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav-wrap">
+    <a href="#home" class="logo">
+      <span class="name">JK <em>Jewelry</em> N Shades</span>
+      <span class="tag">Quality Jewelry Since 2020</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#wholesale">Wholesale</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-whatsapp btn-sm" id="headerWA" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.29-1.39a9.87 9.87 0 0 0 4.7 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.84 14.03c-.25.7-1.45 1.36-2 1.45-.53.09-1.16.13-1.87-.12-.43-.15-.98-.33-1.69-.65-2.97-1.28-4.9-4.26-5.05-4.46-.15-.2-1.2-1.6-1.2-3.05 0-1.46.77-2.17 1.04-2.47.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.66-.08.18-.2.76-.89.97-1.19.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.72-.17 1.42z"/></svg>
+        <span class="full">Chat on WhatsApp</span>
+        <span style="display:inline">Chat</span>
+      </a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#wholesale">Wholesale</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="mm-actions">
+    <a href="#products" class="btn btn-gold btn-block">Shop the Collection</a>
+    <a id="mobileMenuWA" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">Chat on WhatsApp</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-inner reveal">
+    <span class="hero-eyebrow">Lagos, Nigeria · Est. 2020</span>
+    <h1>Elevate Your Style with <em>JK Jewelry N Shades</em></h1>
+    <p class="sub">Your trusted supplier of premium jewelry, sunglasses, and wristwatches in Lagos. Selling quality pieces since 2020.</p>
+    <div class="hero-ctas">
+      <a href="#products" class="btn btn-gold">Shop the Collection</a>
+      <a id="heroWA" target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
+    </div>
+    <div class="hero-trust">
+      <div class="hero-trust-item">
+        <span class="ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </span>
+        <span>Over 20,000+ Followers</span>
+      </div>
+      <div class="hero-trust-item">
+        <span class="ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15 8.5 22 9.5 17 14.5 18.5 21.5 12 18 5.5 21.5 7 14.5 2 9.5 9 8.5 12 2"/></svg>
+        </span>
+        <span>1,000+ Verified Reviews</span>
+      </div>
+      <div class="hero-trust-item">
+        <span class="ico">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </span>
+        <span>CAC Registered Business</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STATS -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat-item reveal"><h3><span>20,000+</span></h3><p>Happy Followers</p></div>
+    <div class="stat-item reveal"><h3><span>1,000+</span></h3><p>Verified Reviews</p></div>
+    <div class="stat-item reveal"><h3><span>6+</span></h3><p>Years in Business</p></div>
+    <div class="stat-item reveal"><h3><span>24/7</span></h3><p>Customer Support</p></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <img src="https://i.postimg.cc/sxSdJd2m/1784126237009.png" alt="Premium jewelry set from JK Jewelry N Shades" loading="lazy">
+      <div class="about-badge">
+        <span class="num">6+</span>
+        <span class="lbl">Years of<br>Trusted Service</span>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <span class="eyebrow">About Us</span>
+      <h2>Quality, Elegance, and Reliability Since 2020</h2>
+      <p style="margin-top:18px;">At JK Jewelry N Shades, we believe that luxury should be accessible. For over six years, we have been dedicated to sourcing and supplying premium fashion accessories, including exquisite jewelry, statement sunglasses, and timeless wristwatches. Our commitment goes beyond just sales; we are building a legacy of trust with over 20,000+ happy followers and 1,000+ verified customer reviews. Whether you are looking for that perfect gift or stocking up your own boutique, we bring quality pieces directly from our Lagos base to your doorstep with 24/7 support.</p>
+      <div class="about-points">
+        <div class="about-point"><span class="dot"></span><strong>Authentic sourcing</strong></div>
+        <div class="about-point"><span class="dot"></span><strong>Lagos-based, nationwide reach</strong></div>
+        <div class="about-point"><span class="dot"></span><strong>Retail &amp; wholesale friendly</strong></div>
+        <div class="about-point"><span class="dot"></span><strong>Instant WhatsApp ordering</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHOLESALE BANNER -->
+<section class="wholesale" id="wholesale">
+  <div class="container wholesale-inner reveal">
+    <div>
+      <span class="wholesale-eyebrow">Wholesale Program</span>
+      <h2>Want to start your own jewelry business? Start with as low as <strong>₦20,000!</strong> Join our Telegram community.</h2>
+    </div>
+    <div class="wholesale-actions">
+      <a href="https://t.me/09015713696" target="_blank" rel="noopener" class="btn btn-light">Join Telegram Community</a>
+      <a id="wholesaleWA" target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Wholesale Inquiry</a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED COLLECTIONS -->
+<section class="collections" id="collections">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center;">Shop by Category</span>
+      <h2>Featured Collections</h2>
+      <p>Curated pieces across five signature categories — tap any collection to browse.</p>
+    </div>
+    <div class="collections-grid">
+      <div class="collection-card reveal" data-cat="watches">
+        <img src="https://i.postimg.cc/8PCD35Cs/1784211615737.png" alt="Watches collection" loading="lazy">
+        <div class="collection-label">
+          <h3>Watches</h3>
+          <span>Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </div>
+      <div class="collection-card reveal" data-cat="jewelry">
+        <img src="https://i.postimg.cc/sxSdJd2m/1784126237009.png" alt="Jewelry sets collection" loading="lazy">
+        <div class="collection-label">
+          <h3>Jewelry Sets</h3>
+          <span>Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </div>
+      <div class="collection-card reveal" data-cat="necklaces">
+        <img src="https://i.postimg.cc/fTgZhN3J/1784212315212.png" alt="Necklaces collection" loading="lazy">
+        <div class="collection-label">
+          <h3>Necklaces</h3>
+          <span>Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </div>
+      <div class="collection-card reveal" data-cat="bracelets">
+        <img src="https://i.postimg.cc/JnyYJf7s/1784220428023.png" alt="Bracelets collection" loading="lazy">
+        <div class="collection-label">
+          <h3>Bracelets</h3>
+          <span>Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </div>
+      <div class="collection-card reveal" data-cat="sunglasses">
+        <img src="https://i.postimg.cc/TYnjzRN0/1784211892489.png" alt="Sunglasses collection" loading="lazy">
+        <div class="collection-label">
+          <h3>Sunglasses</h3>
+          <span>Shop Now <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT GRID -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center;">Full Catalog</span>
+      <h2>Our Collection</h2>
+      <p>Every piece is available for instant order — tap "Order Now" and confirm on WhatsApp in seconds.</p>
+    </div>
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All Products</button>
+      <button class="filter-btn" data-filter="watches">Watches</button>
+      <button class="filter-btn" data-filter="jewelry">Jewelry Sets</button>
+      <button class="filter-btn" data-filter="necklaces">Necklaces</button>
+      <button class="filter-btn" data-filter="bracelets">Bracelets</button>
+      <button class="filter-btn" data-filter="sunglasses">Sunglasses</button>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- CUSTOM REQUEST -->
+<section class="custom-request">
+  <div class="container">
+    <div class="cr-card reveal">
+      <div class="cr-inner">
+        <h2>Can't Find Exactly What You Want?</h2>
+        <p>Didn't see exactly what you were looking for? We have hundreds of exclusive designs in our vault that are updated daily to keep you ahead of the trend. Don't settle for less—let's find your perfect style together! Click the button below to chat with our personal shoppers, browse our full private catalog, or inquire about our latest arrivals. We are online 24/7 and ready to help.</p>
+        <a href="https://wa.me/2349015713696" target="_blank" rel="noopener" class="btn btn-whatsapp">Chat With a Personal Shopper</a>
+        <br>
+        <span class="cr-updated">✦ Catalog updated daily ✦</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMER ASSURANCE -->
+<section class="assurance">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow" style="justify-content:center;">Why Shop With Us</span>
+      <h2>Buy With Confidence</h2>
+    </div>
+    <div class="assurance-grid">
+      <div class="assurance-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div>
+        <h4>Authentic Quality Products</h4>
+        <p>Every piece is carefully sourced and quality-checked before it reaches you.</p>
+      </div>
+      <div class="assurance-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h4>Fast Nationwide Delivery</h4>
+        <p>Wherever you are in Nigeria, we get your order to your doorstep quickly.</p>
+      </div>
+      <div class="assurance-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h4>Secure Payment Process</h4>
+        <p>Pay only to our verified official account after WhatsApp confirmation.</p>
+      </div>
+      <div class="assurance-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+        <h4>Responsive Customer Support</h4>
+        <p>Our team is online 24/7 to answer questions and guide your order.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo">
+        <span class="name">JK <em style="color:var(--gold);font-style:normal;">Jewelry</em> N Shades</span>
+        <span class="tag">Quality Jewelry Since 2020</span>
+      </div>
+      <p>Lagos' trusted supplier of premium jewelry, sunglasses and wristwatches. Open 24 hours, Monday – Sunday.</p>
+      <p class="footer-hours" style="margin-top:14px;">🕐 Open 24 Hours, Monday - Sunday</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#wholesale">Wholesale</a></li>
+        <li><a href="#products">Shop All</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:fatiayomitan@gmail.com">fatiayomitan@gmail.com</a></li>
+        <li><a href="https://wa.me/2349015713696" target="_blank" rel="noopener">WhatsApp: +234 901 571 3696</a></li>
+        <li><a href="https://facebook.com/Jk_jewelries" target="_blank" rel="noopener">Facebook: Jk_jewelries</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Secure Ordering</h4>
+      <p style="font-size:13px;color:rgba(255,255,255,.62);">How to secure your order: click "Order Now" on any product to start a conversation on WhatsApp. Our team verifies availability and guides you through the process instantly.</p>
+      <div class="secure-box">
+        <p>Payments are accepted only to our official account:</p>
+        <div class="acct">Opay · 9015713696 (Fati Ay...)</div>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <div>© 2026 JK Jewelry N Shades. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="mobile-sticky-cta" id="mobileStickyCta">
+  <a id="stickyMobileWA" target="_blank" rel="noopener" class="btn btn-whatsapp">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.29-1.39a9.87 9.87 0 0 0 4.7 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.84 14.03c-.25.7-1.45 1.36-2 1.45-.53.09-1.16.13-1.87-.12-.43-.15-.98-.33-1.69-.65-2.97-1.28-4.9-4.26-5.05-4.46-.15-.2-1.2-1.6-1.2-3.05 0-1.46.77-2.17 1.04-2.47.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.66-.08.18-.2.76-.89.97-1.19.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.72-.17 1.42z"/></svg>
+    Chat on WhatsApp
+  </a>
+</div>
+
+<!-- FLOATING WHATSAPP ICON -->
+<a href="https://wa.me/2349015713696" target="_blank" rel="noopener" class="floating-whatsapp" id="floatingWA" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.29-1.39a9.87 9.87 0 0 0 4.7 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.84 14.03c-.25.7-1.45 1.36-2 1.45-.53.09-1.16.13-1.87-.12-.43-.15-.98-.33-1.69-.65-2.97-1.28-4.9-4.26-5.05-4.46-.15-.2-1.2-1.6-1.2-3.05 0-1.46.77-2.17 1.04-2.47.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.66-.08.18-.2.76-.89.97-1.19.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.72-.17 1.42z"/></svg>
+</a>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var WA_NUMBER = "2349015713696";
+
+  function waBaseLink(){
+    return "https://wa.me/" + WA_NUMBER;
+  }
+  function waProductLink(name, priceLabel, imageUrl){
+    var text = "Hi, I would like to order this product: " + name + " for " + priceLabel + ". Here is the image: " + imageUrl + ". Is it still available?";
+    return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+  }
+  function waWholesaleLink(){
+    var text = "Hi, I'm interested in the JK Jewelry N Shades wholesale program. Please share more details.";
+    return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+  }
+  function waGeneralLink(){
+    var text = "Hi, I'd like to chat with JK Jewelry N Shades about your products.";
+    return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+  }
+
+  // Wire up static WhatsApp CTAs
+  ["headerWA","heroWA","mobileMenuWA","stickyMobileWA"].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.href = waGeneralLink();
+  });
+  var wsWA = document.getElementById("wholesaleWA");
+  if(wsWA) wsWA.href = waWholesaleLink();
+
+  /* ---------------- PRODUCT DATA ---------------- */
+  var PRODUCTS = [
+    {id:1,name:"Ladies Wristwatch Set",price:29000,cat:"watches",badge:null,limited:false,
+      images:["https://i.postimg.cc/mDKWM2Bv/1784126113117.png"]},
+    {id:2,name:"Stainless Steel Jewelry",price:2500,cat:"jewelry",badge:"hot",limited:false,
+      images:["https://i.postimg.cc/J7BL8JQW/1784126214152.png"]},
+    {id:3,name:"Ladies Jewellery Set",price:29000,cat:"jewelry",badge:"best",limited:false,
+      images:["https://i.postimg.cc/sxSdJd2m/1784126237009.png"]},
+    {id:4,name:"Luxury Tennis Jewellery",price:4500,cat:"jewelry",badge:null,limited:false,
+      images:["https://i.postimg.cc/3rDThpZx/1784126465095.png"]},
+    {id:5,name:"Necklace and Earrings Set",price:4500,cat:"necklaces",badge:null,limited:false,
+      images:["https://i.postimg.cc/Vsb8wMF1/1784126554587.png"]},
+    {id:6,name:"Fashion Necklace On Sales",price:3000,cat:"necklaces",badge:"hot",limited:false,
+      images:["https://i.postimg.cc/ry5Pg9Jf/1784126916614.png"]},
+    {id:7,name:"Titanium Steel Jewellery",price:3500,cat:"jewelry",badge:null,limited:false,
+      images:["https://i.postimg.cc/gc3T4KD0/1784126841870.png"]},
+    {id:8,name:"Fashion Necklace With Earrings",price:4500,cat:"necklaces",badge:null,limited:false,
+      images:["https://i.postimg.cc/ry5Pg9JK/1784126662945.png"]},
+    {id:9,name:"Jewellery Set (Without Ring)",price:6000,cat:"jewelry",badge:null,limited:true,
+      images:["https://i.postimg.cc/DyFYNbjP/1784126982044.png"]},
+    {id:10,name:"Hublot Watch",price:14500,cat:"watches",badge:"best",limited:false,
+      images:["https://i.postimg.cc/xTYFZbx4/1784145972772.png","https://i.postimg.cc/TYGHsW7z/1784146215976.png","https://i.postimg.cc/zXjPYX4N/1784146397388.png"]},
+    {id:11,name:"Customised Necklace",price:null,cat:"necklaces",badge:null,limited:true,
+      images:["https://i.postimg.cc/X78D67t5/1784146815987.png"]},
+    {id:12,name:"Ladies Jewellery Set",price:28000,cat:"jewelry",badge:null,limited:false,
+      images:["https://i.postimg.cc/dVVNscKk/1784147477438.png","https://i.postimg.cc/dVVNscK9/1784147666165.png"]},
+    {id:13,name:"Ladies Stylish Bracelets",price:5000,cat:"bracelets",badge:null,limited:false,
+      images:["https://i.postimg.cc/K8pq4pZ9/1784147722895.png"]},
+    {id:14,name:"Fashion Necklace",price:4500,cat:"necklaces",badge:null,limited:false,
+      images:["https://i.postimg.cc/gJrqQ817/1784211535917.png"]},
+    {id:15,name:"Rolex Watch",price:14500,cat:"watches",badge:"best",limited:false,
+      images:["https://i.postimg.cc/8PCD35Cs/1784211615737.png"]},
+    {id:16,name:"Silver Rolex Wristwatch",price:14500,cat:"watches",badge:null,limited:false,
+      images:["https://i.postimg.cc/L8RkRrrM/1784211812797.png"]},
+    {id:17,name:"Fashion Nerd Glasses",price:6500,cat:"sunglasses",badge:null,limited:false,
+      images:["https://i.postimg.cc/TYnjzRN0/1784211892489.png"]},
+    {id:18,name:"Rolex Watch",price:14500,cat:"watches",badge:null,limited:false,
+      images:["https://i.postimg.cc/rwcGcv77/1784212007138.png"]},
+    {id:19,name:"Nerd Glasses",price:6500,cat:"sunglasses",badge:null,limited:false,
+      images:["https://i.postimg.cc/02Nx3QNK/1784212111471.png"]},
+    {id:20,name:"Nerd Glasses",price:6500,cat:"sunglasses",badge:null,limited:false,
+      images:["https://i.postimg.cc/WbfjPvDz/1784212214455.png"]},
+    {id:21,name:"Necklace Set With Exact Box",price:11000,cat:"necklaces",badge:null,limited:true,
+      images:["https://i.postimg.cc/fTgZhN3J/1784212315212.png"]},
+    {id:22,name:"Hublot Wristwatch",price:12500,cat:"watches",badge:null,limited:false,
+      images:["https://i.postimg.cc/zGbNzcK8/1784212394146.png"]},
+    {id:23,name:"G-Shock Watch",price:12500,cat:"watches",badge:null,limited:false,
+      images:["https://i.postimg.cc/Nj3c5kkL/1784212460507.png","https://i.postimg.cc/HLbC5862/1784212521483.png","https://i.postimg.cc/XYcRY6q1/1784212588066.png"]},
+    {id:24,name:"Poedgar Watch",price:22000,cat:"watches",badge:null,limited:false,
+      images:["https://i.postimg.cc/7ZMFZrhQ/1784212631466.png"]},
+    {id:25,name:"Poedgar Watch",price:22000,cat:"watches",badge:null,limited:false,
+      images:["https://i.postimg.cc/vZLJZwTC/1784212957196.png"]},
+    {id:26,name:"Chunky Bangles",price:5000,cat:"bracelets",badge:null,limited:false,
+      images:["https://i.postimg.cc/T3qz3v1z/1784213012395.png"]},
+    {id:27,name:"Bangles",price:5000,cat:"bracelets",badge:null,limited:false,
+      images:["https://i.postimg.cc/zB367Ljk/1784217648854.png"]},
+    {id:28,name:"Portable Bangles",price:5000,cat:"bracelets",badge:null,limited:false,
+      images:["https://i.postimg.cc/QMYnF83g/1784217857051.png"]},
+    {id:29,name:"Flowery Earrings",price:4000,cat:"jewelry",badge:null,limited:false,
+      images:["https://i.postimg.cc/tgvmsqjc/1784219983313.png"]},
+    {id:30,name:"Chunky Hoops",price:7000,cat:"jewelry",badge:null,limited:false,
+      images:["https://i.postimg.cc/MTc3RCZ2/1784220232329.png"]},
+    {id:31,name:"Chunky Hoops",price:7000,cat:"jewelry",badge:null,limited:false,
+      images:["https://i.postimg.cc/9M4gT6Xf/1784220292411.png"]},
+    {id:32,name:"Luxurious Bangles",price:7000,cat:"bracelets",badge:null,limited:false,
+      images:["https://i.postimg.cc/JnyYJf7s/1784220428023.png"]},
+    {id:33,name:"Bangles",price:7000,cat:"bracelets",badge:null,limited:false,
+      images:["https://i.postimg.cc/G2Z7jX9x/1784220532190.png"]},
+    {id:34,name:"Rolex Watch",price:12500,cat:"watches",badge:"new",limited:false,
+      images:["https://i.postimg.cc/Y0YXDQWK/1784220710438.png","https://i.postimg.cc/CMq6Kp6R/1784220841338.png","https://i.postimg.cc/28N9b9PK/1784220977243.png"]},
+    {id:35,name:"Calvin Klein Watch",price:12500,cat:"watches",badge:"new",limited:false,
+      images:["https://i.postimg.cc/6QMFCVdq/file-000000003e8c71f4a6c5e674dc973f51.png"]},
+    {id:36,name:"Michael Kors Watch",price:12500,cat:"watches",badge:"new",limited:false,
+      images:["https://i.postimg.cc/pds3KQD6/file-00000000f2e071f4b8f1ceeb799ff7fc.png"]},
+    {id:37,name:"Chunky Earrings",price:7000,cat:"jewelry",badge:"new",limited:false,
+      images:["https://i.postimg.cc/xTVpJpWF/Screenshot-20260716-180016-Gallery.jpg"]}
+  ];
+
+  var CAT_LABELS = {watches:"Watches",jewelry:"Jewelry",necklaces:"Necklaces",bracelets:"Bracelets",sunglasses:"Sunglasses"};
+  var BADGE_LABELS = {new:"New Arrival",best:"Best Seller",hot:"Hot Deal"};
+
+  function formatPrice(p){
+    return p === null ? "Price on Request" : "₦" + p.toLocaleString("en-NG");
+  }
+
+  function renderGrid(filter){
+    var grid = document.getElementById("productGrid");
+    grid.innerHTML = "";
+    var list = filter === "all" ? PRODUCTS : PRODUCTS.filter(function(p){return p.cat === filter;});
+
+    list.forEach(function(p){
+      var priceLabel = formatPrice(p.price);
+      var card = document.createElement("div");
+      card.className = "product-card reveal";
+
+      var badgeHtml = "";
+      if(p.badge){
+        badgeHtml = '<span class="badge ' + p.badge + '">' + BADGE_LABELS[p.badge] + "</span>";
+      }
+      var stockHtml = p.limited ? '<span class="stock-flag">Only a few left in stock</span>' : "";
+
+      var swatchesHtml = "";
+      if(p.images.length > 1){
+        swatchesHtml = '<div class="swatches">' + p.images.map(function(img, idx){
+          return '<div class="swatch' + (idx === 0 ? ' active' : '') + '" data-idx="' + idx + '"><img src="' + img + '" alt="' + p.name + ' variant ' + (idx+1) + '" loading="lazy"></div>';
+        }).join("") + "</div>";
+      }
+
+      card.innerHTML =
+        '<div class="product-media">' +
+          badgeHtml + stockHtml +
+          '<img src="' + p.images[0] + '" alt="' + p.name + '" loading="lazy" class="main-img">' +
+        "</div>" +
+        swatchesHtml +
+        '<div class="product-info">' +
+          '<span class="product-cat">' + CAT_LABELS[p.cat] + "</span>" +
+          '<h3 class="product-name">' + p.name + "</h3>" +
+          '<div class="product-price">' + priceLabel + "</div>" +
+          '<a class="product-order" target="_blank" rel="noopener">' +
+            '<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.29-1.39a9.87 9.87 0 0 0 4.7 1.2h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.84 14.03c-.25.7-1.45 1.36-2 1.45-.53.09-1.16.13-1.87-.12-.43-.15-.98-.33-1.69-.65-2.97-1.28-4.9-4.26-5.05-4.46-.15-.2-1.2-1.6-1.2-3.05 0-1.46.77-2.17 1.04-2.47.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.02 2.1 1.33 2.4 1.48.3.15.48.13.66-.08.18-.2.76-.89.97-1.19.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.72-.17 1.42z"/></svg>' +
+            "Order Now" +
+          "</a>" +
+        "</div>";
+
+      var orderLink = card.querySelector(".product-order");
+      var mainImg = card.querySelector(".main-img");
+
+      function updateOrderLink(activeImg){
+        orderLink.href = waProductLink(p.name, priceLabel, activeImg);
+      }
+      updateOrderLink(p.images[0]);
+
+      if(p.images.length > 1){
+        var swatchEls = card.querySelectorAll(".swatch");
+        swatchEls.forEach(function(sw){
+          sw.addEventListener("click", function(){
+            var idx = parseInt(sw.getAttribute("data-idx"), 10);
+            var newSrc = p.images[idx];
+            mainImg.style.opacity = "0";
+            setTimeout(function(){
+              mainImg.src = newSrc;
+              mainImg.style.opacity = "1";
+            }, 180);
+            swatchEls.forEach(function(s){s.classList.remove("active");});
+            sw.classList.add("active");
+            updateOrderLink(newSrc);
+          });
+        });
+      }
+
+      grid.appendChild(card);
+    });
+
+    observeReveals();
+  }
+
+  // Filter buttons
+  var filterBtns = document.querySelectorAll(".filter-btn");
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      filterBtns.forEach(function(b){b.classList.remove("active");});
+      btn.classList.add("active");
+      renderGrid(btn.getAttribute("data-filter"));
+    });
+  });
+
+  // Collection cards scroll + filter
+  document.querySelectorAll(".collection-card").forEach(function(card){
+    card.addEventListener("click", function(){
+      var cat = card.getAttribute("data-cat");
+      var targetBtn = document.querySelector('.filter-btn[data-filter="' + cat + '"]');
+      if(targetBtn){
+        filterBtns.forEach(function(b){b.classList.remove("active");});
+        targetBtn.classList.add("active");
+        renderGrid(cat);
+      }
+      document.getElementById("products").scrollIntoView({behavior:"smooth"});
+    });
+  });
+
+  renderGrid("all");
+
+  /* ---------------- HEADER SCROLL STATE ---------------- */
+  var header = document.getElementById("siteHeader");
+  window.addEventListener("scroll", function(){
+    header.classList.toggle("scrolled", window.scrollY > 10);
+  }, {passive:true});
+
+  /* ---------------- MOBILE MENU ---------------- */
+  var hamburger = document.getElementById("hamburgerBtn");
+  var mobileMenu = document.getElementById("mobileMenu");
+  hamburger.addEventListener("click", function(){
+    hamburger.classList.toggle("open");
+    mobileMenu.classList.toggle("open");
+  });
+  mobileMenu.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(){
+      hamburger.classList.remove("open");
+      mobileMenu.classList.remove("open");
+    });
+  });
+
+  /* ---------------- REVEAL ON SCROLL ---------------- */
+  function observeReveals(){
+    var items = document.querySelectorAll(".reveal:not(.in)");
+    if(!("IntersectionObserver" in window)){
+      items.forEach(function(el){el.classList.add("in");});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    items.forEach(function(el){io.observe(el);});
+  }
+  observeReveals();
+
+})();
+</script>
+</body>
+</html>
